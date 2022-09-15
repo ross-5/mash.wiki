@@ -1,3 +1,16 @@
+# 9-15-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Set up Dev Environments
+### What are you working on?
+* Prioritizing Features
+### What do you plan to do next?
+* Continue to Learn Unity
+## Duration
+16 minutes
+
 # 9-8-22
 ## Absent
 none
