@@ -1,3 +1,17 @@
+# 9-21-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* User stories
+### What are you working on?
+* continue learning unity
+### What do you plan to do next?
+* one stage and character, the bare bones.
+## Duration
+45 minutes
+
+
 # 9-15-22
 ## Absent
 none
