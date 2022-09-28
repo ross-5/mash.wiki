@@ -1,3 +1,16 @@
+# 9-28-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* a stage is done
+### What are you working on?
+* player class
+### What do you plan to do next?
+* The design documentation
+## Duration
+15 minutes
+
 # 9-21-22
 ## Absent
 none
