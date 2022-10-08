@@ -1,3 +1,16 @@
+# 10-8-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Begun work on a player class
+### What are you working on?
+* UML Designs
+### What do you plan to do next?
+* UI Mockups
+## Duration
+2 hours
+
 # 9-28-22
 ## Absent
 none
