@@ -1,3 +1,42 @@
+# 11-7-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Finished main menu and player health
+### What are you working on?
+* Attacks and a game over screen
+### What do you plan to do next?
+* Work on Demo 1 presentation
+## Duration
+1 hour
+
+# 11-1-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Finishing a character and stage
+### What are you working on?
+* A health system and main menu
+### What do you plan to do next?
+* player attacks
+## Duration
+40 minutes
+
+# 10-24-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* UI mockups
+### What are you working on?
+* Finishing a character and stage
+### What do you plan to do next?
+* A health system and main menu
+## Duration
+1 hour
+
 # 10-8-22
 ## Absent
 none
