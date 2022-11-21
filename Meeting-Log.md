@@ -1,3 +1,29 @@
+# 11-21-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Fixed attacks, added a second stage
+### What are you working on?
+* Character select screen
+### What do you plan to do next?
+* Add a third stage and more characters
+## Duration
+40 minutes
+
+# 11-14-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Got our first demo finished
+### What are you working on?
+* Attack fixes
+### What do you plan to do next?
+* Add a second stage and new
+## Duration
+40 minutes
+
 # 11-7-22
 ## Absent
 none
