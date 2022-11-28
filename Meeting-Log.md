@@ -1,3 +1,16 @@
+# 11-28-22
+## Absent
+none
+## Meeting Summary
+### What have you done?
+* Added Stage 3 and block
+### What are you working on?
+* Stage 2 and 3 improvements, dash attack, and other fixes
+### What do you plan to do next?
+* Work on phase 2 demonstration
+## Duration
+30 minutes
+
 # 11-21-22
 ## Absent
 none
